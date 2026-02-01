@@ -1,0 +1,27 @@
+{
+  "name": "methoddka-app",
+  "version": "1.0.0",
+  "description": "MethodDka - High Precision Polynomial Solver",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win --x64"
+  },
+  "build": {
+    "appId": "com.methoddka.app",
+    "productName": "MethodDka",
+    "win": {
+      "target": [
+        "msi"
+      ]
+    }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "author": {
+    "name": "小泉嘉章",
+    "email": "ja142397@s6.dion.ne.jp"
+  }
+}
